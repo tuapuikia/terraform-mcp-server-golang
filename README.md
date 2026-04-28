@@ -21,7 +21,7 @@ go run main.go
 ### Using go run from GitHub
 
 ```bash
-go run github.com/dknyvice/terraform-mcp-server-golang@latest
+go run github.com/tuapuikia/terraform-mcp-server-golang@latest
 ```
 
 ## Configuration

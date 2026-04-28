@@ -6,10 +6,10 @@ import (
 	"log"
 	"os"
 
-	"github.com/dknyvice/terraform-mcp-server-golang/internal/config"
-	"github.com/dknyvice/terraform-mcp-server-golang/internal/registry"
-	"github.com/dknyvice/terraform-mcp-server-golang/internal/tfe"
-	"github.com/dknyvice/terraform-mcp-server-golang/internal/tools"
+	"github.com/tuapuikia/terraform-mcp-server-golang/internal/config"
+	"github.com/tuapuikia/terraform-mcp-server-golang/internal/registry"
+	"github.com/tuapuikia/terraform-mcp-server-golang/internal/tfe"
+	"github.com/tuapuikia/terraform-mcp-server-golang/internal/tools"
 	"github.com/mark3labs/mcp-go/server"
 )
 

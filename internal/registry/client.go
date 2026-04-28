@@ -9,7 +9,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/dknyvice/terraform-mcp-server-golang/internal/config"
+	"github.com/tuapuikia/terraform-mcp-server-golang/internal/config"
 )
 
 const DefaultPublicRegistryURL = "https://registry.terraform.io"

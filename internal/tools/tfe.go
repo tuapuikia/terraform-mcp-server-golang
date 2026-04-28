@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/dknyvice/terraform-mcp-server-golang/internal/tfe"
+	"github.com/tuapuikia/terraform-mcp-server-golang/internal/tfe"
 	"github.com/mark3labs/mcp-go/mcp"
 	"github.com/mark3labs/mcp-go/server"
 )

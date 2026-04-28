@@ -1,4 +1,4 @@
-module github.com/dknyvice/terraform-mcp-server-golang
+module github.com/tuapuikia/terraform-mcp-server-golang
 
 go 1.26.2
 

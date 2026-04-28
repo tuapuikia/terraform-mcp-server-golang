@@ -10,7 +10,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/dknyvice/terraform-mcp-server-golang/internal/config"
+	"github.com/tuapuikia/terraform-mcp-server-golang/internal/config"
 )
 
 type TFEClient struct {
