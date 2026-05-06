@@ -1,0 +1,5 @@
+54ed9927e050cf43b9dac73313fb84c90c21b18295da858a959a662703c001f0  terraform-mcp-server-darwin-amd64
+30b047ba6b03a8ef16deb59cc4b19ea79d650c8318e544e25a1b4cb555913feb  terraform-mcp-server-darwin-arm64
+1c9bb7520e96823c90c81b7c061432e12b92145bcdc1a0dcdac432e87e5c2fb4  terraform-mcp-server-linux-amd64
+ca3511027f3ac7a5c9be356d77b73c4e8995f60315a9b73af19f9530854c6b2b  terraform-mcp-server-linux-arm64
+563f622666ce33bd45d3972133f3796caa6a04c383358ebdb084bba16485dbf2  terraform-mcp-server-windows-amd64.exe
